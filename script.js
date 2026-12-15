@@ -22,13 +22,11 @@ let calculateGrade = (score) => {
     }    
 };
 
-calculateGrade(85); // returns "B"
 
 let filterStudents = (students, minScore) => {
     return students.filter(student => student.score >= minScore);
 };
 
-filterStudents(students, 80); // returns [{ name: "Hana", score: 90, track: "Frontend" }, { name: "Sara", score: 85, track: "Frontend" }]
 
 let averageScore = (students) => {
     const total = students.reduce((sum, student) => sum + student.score, 0);
@@ -37,7 +35,7 @@ let averageScore = (students) => {
     }
     return total / students.length;
 };
-averageScore(students); // returns 76.25
+
 
 let searchByName = (students, query) => {
     return students.filter(student => student.name.toLowerCase().includes(query.toLowerCase()));
